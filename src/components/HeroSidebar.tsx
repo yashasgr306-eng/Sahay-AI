@@ -1,9 +1,9 @@
 'use client';
 
 import React, { useRef, useState, useEffect } from 'react';
-import { useAuth } from '@/lib/firebase/auth';
-import { visionModel, fileToGenerativePart } from '@/lib/firebase/ai';
-import { getUserProfile, UserProfile, getUserApplications, SchemeApplication } from '@/lib/firebase/firestore';
+import { useAuth } from '../lib/firebase/auth';
+import { visionModel, fileToGenerativePart } from '../lib/firebase/ai';
+import { getUserProfile, UserProfile, getUserApplications, SchemeApplication } from '../lib/firebase/firestore';
 import ProfileSetupModal from './ProfileSetupModal';
 
 export default function HeroSidebar({ onOpenChat }: { onOpenChat?: () => void }) {

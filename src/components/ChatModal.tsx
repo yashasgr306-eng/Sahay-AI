@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { textModel } from '@/lib/firebase/ai';
-import { useAuth } from '@/lib/firebase/auth';
+import { textModel } from '../lib/firebase/ai';
+import { useAuth } from '../lib/firebase/auth';
 
 export default function ChatModal({ isOpen, onClose }: { isOpen: boolean, onClose: () => void }) {
     const { user } = useAuth();

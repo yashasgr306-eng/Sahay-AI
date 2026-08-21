@@ -1,11 +1,11 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import TopNavBar from '@/components/TopNavBar';
-import HeroSidebar from '@/components/HeroSidebar';
-import ChatModal from '@/components/ChatModal';
-import { getSchemes, Scheme, applyForScheme, getUserApplications, SchemeApplication } from '@/lib/firebase/firestore';
-import { useAuth } from '@/lib/firebase/auth';
+import TopNavBar from '../components/TopNavBar';
+import HeroSidebar from '../components/HeroSidebar';
+import ChatModal from '../components/ChatModal';
+import { getSchemes, Scheme, applyForScheme, getUserApplications, SchemeApplication } from '../lib/firebase/firestore';
+import { useAuth } from '../lib/firebase/auth';
 
 export default function Home() {
     const { user } = useAuth();

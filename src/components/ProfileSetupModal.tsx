@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState } from 'react';
-import { useAuth } from '@/lib/firebase/auth';
-import { saveUserProfile } from '@/lib/firebase/firestore';
+import { useAuth } from '../lib/firebase/auth';
+import { saveUserProfile } from '../lib/firebase/firestore';
 
 export default function ProfileSetupModal({ isOpen, onClose, onSaved }: { isOpen: boolean, onClose: () => void, onSaved: () => void }) {
     const { user } = useAuth();

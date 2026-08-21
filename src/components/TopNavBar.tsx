@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { useAuth } from '@/lib/firebase/auth';
+import { useAuth } from '../lib/firebase/auth';
 
 export default function TopNavBar() {
     const { user, loading, signInWithGoogle, signOutUser } = useAuth();
