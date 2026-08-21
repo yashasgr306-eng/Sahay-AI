@@ -1,0 +1,6 @@
+{
+  "name": "SAHAY AI",
+  "description": "AI-powered citizen service portal for Indian government schemes discovery, eligibility checking, OCR document verification, and guided application assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
